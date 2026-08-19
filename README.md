@@ -1,3 +1,5 @@
+
+
 # 五分钟部署
 
 ## 1.准备个github账号，chatgpt api
@@ -30,7 +32,7 @@ https://platform.openai.com/account/api-keys  API KEY在这里获取
 
 ![image](https://user-images.githubusercontent.com/5902016/234778417-d55d94ec-76a0-45af-b8de-489d2984a4a8.png)
 
-## 7.设置访问密码 PASSWORD（有必要请设置）
+## 7.设置访问密码 PASSWORD（有必要请设置，值需以 pwd 开头，部署后在聊天框输入该值）
 
 ![image](https://user-images.githubusercontent.com/5902016/234778448-b95bd7f2-c8eb-444d-85a1-d5834fc796bb.png)
 
@@ -61,4 +63,3 @@ https://platform.openai.com/account/api-keys  API KEY在这里获取
 点击 sync fork按钮
 
 ![image](https://user-images.githubusercontent.com/5902016/234778636-a7624b40-79d8-4769-9bfc-a5c5e7fa131c.png)
-
